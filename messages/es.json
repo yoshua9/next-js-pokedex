@@ -1,0 +1,60 @@
+{
+  "Home": {
+    "nationalDex": "Registro nacional",
+    "species": "especies",
+    "heroDescription": "Explora cada especie como una ficha de la dex. Filtra por tipo o generación, o busca por nombre: la búsqueda también trae la línea evolutiva completa de cada coincidencia.",
+    "typesTile": "Tipos",
+    "generationsTile": "Generaciones",
+    "totalTile": "Total"
+  },
+  "Filters": {
+    "searchPlaceholder": "Buscar por nombre… (incluye evoluciones)",
+    "searchAria": "Buscar Pokémon por nombre",
+    "filterTypeAria": "Filtrar por tipo",
+    "filterGenerationAria": "Filtrar por generación",
+    "allTypes": "Todos los tipos",
+    "allGenerations": "Todas las generaciones",
+    "clear": "Limpiar",
+    "activeFilters": "Filtros activos",
+    "removeFilter": "Quitar filtro"
+  },
+  "List": {
+    "speciesRegistered": "especies registradas",
+    "matchOne": "coincidencia",
+    "matchMany": "coincidencias",
+    "pageWord": "Página",
+    "ofWord": "de",
+    "previous": "← Anterior",
+    "next": "Siguiente →",
+    "listAria": "Listado de Pokémon",
+    "paginationAria": "Paginación",
+    "noResultsTitle": "Sin resultados",
+    "noResultsBody": "Ningún Pokémon coincide con esa combinación de búsqueda y filtros.",
+    "clearFilters": "Limpiar filtros"
+  },
+  "Detail": {
+    "backToList": "Volver al listado",
+    "speciesEntry": "Ficha de especie",
+    "baseStats": "Estadísticas base",
+    "evolutionLine": "Línea evolutiva",
+    "current": "Actual",
+    "dexNo": "Nº",
+    "totalStat": "Total"
+  },
+  "Errors": {
+    "errorEyebrow": "Señal perdida",
+    "errorTitle": "No se pudieron cargar los datos",
+    "errorBody": "La PokéAPI no respondió. Comprueba tu conexión y vuelve a intentarlo.",
+    "retry": "Reintentar",
+    "notFoundEyebrow": "Registro vacío",
+    "notFoundTitle": "Ese Pokémon no existe",
+    "notFoundBody": "El número que buscas no está en el registro nacional.",
+    "error404": "Error 404",
+    "pageNotFound": "Página no encontrada",
+    "goToList": "Ir al listado"
+  },
+  "Toolbar": {
+    "toggleTheme": "Cambiar tema",
+    "switchLanguage": "Cambiar a inglés"
+  }
+}

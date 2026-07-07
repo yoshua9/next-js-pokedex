@@ -1,0 +1,60 @@
+{
+  "Home": {
+    "nationalDex": "National dex",
+    "species": "species",
+    "heroDescription": "Browse every species as a dex entry. Filter by type or generation, or search by name: the search also brings each match's full evolution line.",
+    "typesTile": "Types",
+    "generationsTile": "Generations",
+    "totalTile": "Total"
+  },
+  "Filters": {
+    "searchPlaceholder": "Search by name… (includes evolutions)",
+    "searchAria": "Search Pokémon by name",
+    "filterTypeAria": "Filter by type",
+    "filterGenerationAria": "Filter by generation",
+    "allTypes": "All types",
+    "allGenerations": "All generations",
+    "clear": "Clear",
+    "activeFilters": "Active filters",
+    "removeFilter": "Remove filter"
+  },
+  "List": {
+    "speciesRegistered": "species registered",
+    "matchOne": "match",
+    "matchMany": "matches",
+    "pageWord": "Page",
+    "ofWord": "of",
+    "previous": "← Previous",
+    "next": "Next →",
+    "listAria": "Pokémon list",
+    "paginationAria": "Pagination",
+    "noResultsTitle": "No results",
+    "noResultsBody": "No Pokémon matches that combination of search and filters.",
+    "clearFilters": "Clear filters"
+  },
+  "Detail": {
+    "backToList": "Back to the list",
+    "speciesEntry": "Species entry",
+    "baseStats": "Base stats",
+    "evolutionLine": "Evolution line",
+    "current": "Current",
+    "dexNo": "No.",
+    "totalStat": "Total"
+  },
+  "Errors": {
+    "errorEyebrow": "Signal lost",
+    "errorTitle": "The data could not be loaded",
+    "errorBody": "The PokéAPI did not respond. Check your connection and try again.",
+    "retry": "Retry",
+    "notFoundEyebrow": "Empty record",
+    "notFoundTitle": "That Pokémon does not exist",
+    "notFoundBody": "The number you are looking for is not in the national dex.",
+    "error404": "Error 404",
+    "pageNotFound": "Page not found",
+    "goToList": "Go to the list"
+  },
+  "Toolbar": {
+    "toggleTheme": "Toggle theme",
+    "switchLanguage": "Switch to Spanish"
+  }
+}
